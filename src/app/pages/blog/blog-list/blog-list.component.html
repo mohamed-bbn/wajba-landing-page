@@ -1,0 +1,43 @@
+<section class="map-back">
+    <div class="container">
+        <h1 class="title"> Blog</h1>
+    </div>
+</section>
+<!-- End map-back -->
+
+<section class="blogs">
+    <div class="container">
+        <div class="rowbox">
+            <div class="item" *ngFor="let blog of paginatedBlogs">
+                <a [routerLink]="['/blog', blog.id]" class="photo"> <img [src]="blog.image" alt="{{ blog.title }}" /></a>
+                <div class="card-body">
+                    <a [routerLink]="['/blog', blog.id]" class="title">{{ blog.title }}</a>
+                    <p class="card-text text-muted"> {{ blog.content }} </p>
+                </div>
+                <div class="flex">
+                    <span class="date">
+                            <svg width="17" height="19" viewBox="0 0 17 19" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M11.8333 1V4.33333M5.16667 1V4.33333M1 7.66667H16M2.66667 2.66667H14.3333C15.2538 2.66667 16 3.41286 16 4.33333V16C16 16.9205 15.2538 17.6667 14.3333 17.6667H2.66667C1.74619 17.6667 1 16.9205 1 16V4.33333C1 3.41286 1.74619 2.66667 2.66667 2.66667Z" stroke="#818181" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            {{ blog.date }}
+                        </span>
+                    <a [routerLink]="['/blog', blog.id]" class="btnmore"> Read more</a>
+                </div>
+            </div>
+            <!-- End item -->
+        </div>
+        <!-- ENd rowbox -->
+        <ul class="pagination">
+            <li class="page-item" [class.disabled]="currentPage === 1">
+                <a class="page-link" (click)="changePage(currentPage - 1)">Previous</a>
+            </li>
+            <li class="page-item" *ngFor="let page of [].constructor(totalPages); let i = index" [class.active]="currentPage === i + 1">
+                <a class="page-link" (click)="changePage(i + 1)">{{ i + 1 }}</a>
+            </li>
+            <li class="page-item" [class.disabled]="currentPage === totalPages">
+                <a class="page-link" (click)="changePage(currentPage + 1)">Next</a>
+            </li>
+        </ul>
+    </div>
+</section>
+<!-- End blogs -->

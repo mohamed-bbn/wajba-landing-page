@@ -3,8 +3,6 @@
 @import 'layout/header';
 @import 'layout/min';
 @import 'layout/slider';
-@import 'layout/authentication';
-@import 'layout/error404';
 @import 'layout/footer';
 html,
 body,
@@ -54,19 +52,6 @@ body {}
 a {
     cursor: pointer;
     text-transform: capitalize;
-}
-
-.minhead {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    .seemore {
-        text-decoration: underline;
-        color: $burntred;
-        &:hover {
-            text-decoration: none;
-        }
-    }
 }
 
 select.form-control {
@@ -147,31 +132,25 @@ section {
 }
 
 .pagination {
+    @include flex;
+    gap: $com-spacing-2;
     width: $fullwidth;
-    margin-top: $com-spacing-7;
-    justify-content: center;
+    margin-top: $com-spacing-6;
     overflow: hidden;
-    @media (max-width: 999px) {
-        margin-top: $com-spacing-6;
-        padding-bottom: $com-spacing-3;
-        overflow-x: scroll;
-        justify-content: flex-start;
-    }
+    @media (max-width: 999px) {}
     li {
         display: $inline;
-        margin: $zero $com-spacing-2;
         a,
         span {
             @include flex;
             text-align: center;
             color: $blak;
-            @include border-radius(16px !important);
+            @include border-radius(4px !important);
             min-width: 44px;
             height: 44px;
             border: $zero;
             background: #E6E6E6;
             @include transition(all 0.5s ease-in-out 0s);
-            color: #8B8B8B;
         }
         svg {
             width: 12px;
@@ -183,7 +162,6 @@ section {
             min-width: 84px;
             a {
                 color: $burntred;
-                font-size: 12px;
                 svg {
                     max-width: 12px;
                     height: 12px;
@@ -191,33 +169,21 @@ section {
                 }
             }
         }
-        &:last-child {
-            margin-left: $zero;
-            svg {
-                transform: rotate(90deg);
-                margin-right: $com-spacing-1;
-            }
-        }
-        &:first-child {
-            margin-right: $zero;
-            svg {
-                transform: rotate(-90deg);
-                margin-left: $com-spacing-1;
+        &.active {
+            a {
+                background: $burntred;
+                color: $white;
             }
         }
     }
-    .page-link.active,
-    .page-link:hover {
-        background: $burntred !important;
-        color: $white !important;
-        svg {
-            fill: $white;
-        }
+    .disabled {
+        opacity: 0.7;
+        cursor: no-drop;
     }
 }
 
-.maplink {
-    @include maplink;
+.map-back {
+    @include map-back;
 }
 
 .social {

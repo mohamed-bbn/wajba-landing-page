@@ -7,7 +7,7 @@
     text-decoration: $none;
     list-style: $none;
     color: $colortext;
-    font: normal 400 14px/28px "Inter", sans-serif;
+    font: normal 500 14px/32px "Almarai", sans-serif;
 }
 
 @mixin position($position, $top: null, $right: null, $bottom: null, $left: null) {
@@ -74,23 +74,23 @@
     display: inline-flex;
     align-items: center;
     justify-content: center;
+    gap: $com-spacing-1;
     position: relative;
     // overflow: hidden;
     color: $white;
     outline: $none;
     outline-style: $none;
     border: $zero;
-    text-align: center;
     background: $burntred;
-    border-radius: 8px;
+    border-radius: 60px;
     font-weight: 700;
     white-space: nowrap;
     @include transition(all 0.5s ease-in-out 0s);
     cursor: pointer;
-    padding: $com-spacing-2 $com-spacing-6;
+    padding: $com-spacing-1 $com-spacing-7;
     @media (max-width: 999px) {
-        font-size: 16px;
         font-weight: 500;
+        padding: $com-spacing-1 $com-spacing-4;
     }
     &:hover {
         background: $burnthover;
@@ -101,7 +101,6 @@
         border: $zero;
     }
     svg {
-        margin-right: $com-spacing-1;
         min-width: 22px;
         max-width: 22px;
         @include transition(all 0.5s ease-in-out 0s);
@@ -134,21 +133,22 @@
 @mixin social {
     display: flex;
     align-items: center;
+    flex-wrap: wrap;
+    gap: $com-spacing-1;
     margin-top: $com-spacing-3;
     a {
         @include flex;
         position: relative;
-        min-width: 20px;
-        max-width: 20px;
-        height: 20px;
+        min-width: 36px;
+        max-width: 36px;
+        height: 36px;
         border-radius: 50%;
         background: $white;
-        margin-right: $com-spacing-2;
         @include transition(all 0.5s ease-in-out 0s);
         svg {
             fill: $burntred;
-            width: 12px;
-            height: 12px;
+            width: 20px;
+            height: 20px;
             @include transition(all 0.5s ease-in-out 0s);
         }
         &:hover {
@@ -194,7 +194,6 @@
     text-transform: $none;
     background: $white;
     @include border-radius(14px);
-    border: 1px solid transparent;
     @include transition(all 0.5s ease-in-out 0s);
     &:focus,
     &:hover,
@@ -207,7 +206,7 @@
 }
 
 @mixin title {
-    font-size: 36px;
+    font-size: 34px;
     font-weight: 600;
     line-height: 150%;
     color: $blak;
@@ -220,42 +219,23 @@
 @mixin hyprlink {
     display: flex;
     align-items: center;
-    margin-top: $com-spacing-2;
     color: $white;
     @include transition(all 0.5s ease-in-out 0s);
     &:hover {
         text-decoration: underline
     }
-    svg {
-        margin-right: $com-spacing-2;
-    }
 }
 
 @mixin map-back {
-    @include section;
-    height: 280px;
-    padding: $zero;
-    background: $white;
     @include flex;
+    height: 260px;
+    padding: $zero !important;
+    background: $burntred url(../assets/images/slider.png) no-repeat bottom center;
     @media (max-width: 999px) {
-        height: 230px;
-    }
-    &:before {
-        @include overlay;
-        background: #0000009e;
+        height: 180px;
     }
     .title {
-        @include title;
         color: $white;
-        padding: $zero;
-        margin-top: 94px;
-        text-align: center;
-        &:before {
-            display: $none;
-        }
-        @media (max-width:999px) {
-            font-size: 22px;
-        }
     }
 }
 

@@ -1,340 +1,388 @@
- .typeorder {
-     @include section;
-     padding-bottom: $zero !important;
-     .btnselect {
-         display: flex;
-         align-items: center;
-         margin: $zero $auto;
-         max-width: 765px;
-         height: 48px;
-         border-radius: 8px;
-         padding: $zero $com-spacing-3;
-         cursor: pointer;
-         border: 1.17px solid #616161;
-         svg {
-             margin-left: $com-spacing-3;
-         }
-     }
-     .modal {
-         background: #000000a1;
-         .modal-body {
-             padding: $zero;
-         }
-         .modal-content {
-             overflow: hidden;
-             border-radius: 24px;
-         }
-         .btn-close {
-             @include flex;
-             position: absolute;
-             right: $com-spacing-3;
-             top: $com-spacing-3;
-             width: 14px;
-             height: 14px;
-             z-index: 1;
-             border-radius: 50%;
-             border: 1px solid $red;
-             background: $white;
-             opacity: 1;
-             z-index: 20;
-             svg {
-                 fill: $red;
-                 width: 12px;
-                 height: 12px;
-             }
-         }
-         .field {
-             position: relative;
-             margin: $com-spacing-3 $auto $zero $auto;
-             max-width: 90%;
-         }
-         .nav-tabs {
-             position: relative;
-             max-width: 90%;
-             background: $white;
-             border-radius: 10px;
-             padding: $com-spacing-3;
-             padding-top: $zero;
-             border: $zero;
-             border: 1px solid #C7C7C7;
-             justify-content: center;
-             margin: $com-spacing-3 $auto $zero $auto;
-             z-index: 10;
-             li {
-                 border: $zero;
-                 margin: $com-spacing-3 $com-spacing-2 $zero $com-spacing-2;
-                 @media (max-width: 999px) {
-                     margin: $com-spacing-3 $com-spacing-1 $zero $com-spacing-1;
-                 }
-                 a {
-                     @include flex;
-                     border: $zero;
-                     background: #CCCCCC80;
-                     min-width: 156px;
-                     height: 48px;
-                     border-radius: 10px;
-                     color: $blak;
-                     font-size: 20px;
-                     @include transition(all 0.5s ease-in-out 0s);
-                     &:hover,
-                     &.active {
-                         background: $burntred;
-                         color: $white;
-                     }
-                     @media (max-width: 999px) {
-                         font-size: 14px;
-                         min-width: inherit;
-                         height: 38px;
-                     }
-                 }
-             }
-         }
-         .iframemap {
-             width: $fullwidth;
-             height: 500px;
-             margin-top: -145px;
-             @media (max-width: 999px) {
-                 height: 400px;
-             }
-             @media (max-width: 462px) {
-                 margin-top: -184px;
-             }
-             iframe {
-                 display: block;
-                 width: $fullwidth;
-                 height: $fullwidth;
-                 border: $zero;
-             }
-         }
-         .lacation {
-             padding: $com-spacing-6;
-             @media (max-width: 999px) {
-                 padding: $com-spacing-3;
-             }
-             .bottom {
-                 width: $fullwidth;
-                 margin-top: $com-spacing-3;
-             }
-         }
-         .photo {
-             position: absolute;
-             inset: 0;
-             width: $fullwidth;
-             height: $fullwidth;
-             &::after {
-                 content: "";
-                 position: absolute;
-                 inset: 0;
-                 background: #000000a6;
-             }
-             img {
-                 width: $fullwidth;
-                 height: $fullwidth;
-                 object-fit: cover;
-             }
-         }
-         form {
-             position: relative;
-         }
-         .inputs {
-             max-width: 80%;
-             background: $white;
-             border-radius: 16px;
-             margin: $com-spacing-6 $auto $zero $auto;
-             overflow: hidden;
-             @media (max-width: 667px) {
-                 max-width: 90%;
-                 .row {
-                     display: block;
-                 }
-             }
-             .col {
-                 position: relative;
-                 border-right: 2px solid #C7C7C7;
-                 &.pl-4 {
-                     padding-left: 36px;
-                 }
-                 &:last-child {
-                     border-right: $zero;
-                 }
-                 @media (max-width: 667px) {
-                     border: $zero;
-                     border-bottom: 2px solid #C7C7C7;
-                     &:last-child {
-                         border-bottom: $zero;
-                     }
-                 }
-             }
-             .form-control {
-                 border-radius: $zero;
-                 border: $zero !important;
-                 padding-right: $zero;
-             }
-             .icon {
-                 position: absolute;
-                 left: $com-spacing-5;
-                 top: $com-spacing-2;
-             }
-         }
-         .subinputs {
-             margin: $zero $auto $com-spacing-8 $auto;
-             max-width: 80%;
-             padding: $com-spacing-6;
-             @media (max-width: 667px) {
-                 max-width: $fullwidth;
-                 padding-top: $zero;
-             }
-             .field {
-                 max-width: $fullwidth;
-             }
-             .bottom {
-                 width: $fullwidth;
-             }
-         }
-     }
- }
- 
- .ordereat {
-     .title {
-         text-align: center;
-     }
-     .app-icons {
-         @include flex;
-         margin-top: $com-spacing-6;
-         @media (max-width: 999px) {
-             margin-top: $com-spacing-3;
-         }
-         a {
-             margin: $zero $com-spacing-3;
-             @media (max-width: 999px) {
-                 margin: $zero $com-spacing-2;
-             }
-             img {
-                 min-width: 280px;
-                 max-width: 280px;
-                 height: 85px;
-                 @include transition(all 0.5s ease-in-out 0s);
-                 @media (max-width: 999px) {
-                     min-width: 134px;
-                     max-width: 134px;
-                     height: $auto;
-                 }
-             }
-         }
-     }
- }
- 
- .itemabout {
-     .rowbox {
-         display: grid;
-         grid-template-columns: repeat(2, 1fr);
-         gap: $com-spacing-8;
-         @media (max-width: 999px) {
-             grid-template-columns: 1fr;
-             gap: $zero;
-         }
-     }
-     .item {
-         position: relative;
-         background: $white;
-         border-radius: 16px;
-         padding: $com-spacing-6;
-         box-shadow: 0px 4px 16px 0px #CCCCCC4D;
-         margin-top: $com-spacing-6;
-         @media (max-width: 999px) {
-             padding: $com-spacing-4;
-         }
-         .title {
-             font-size: 20px;
-             font-weight: 500;
-         }
-         .text {
-             margin-top: $com-spacing-1;
-         }
-         .listtext {
-             margin-top: $com-spacing-6;
-             li {
-                 display: flex;
-                 align-items: center;
-                 justify-content: space-between;
-                 margin-top: $com-spacing-6;
-                 .star {
-                     display: flex;
-                     align-items: center;
-                     p {
-                         font-size: 20px;
-                         color: $blak;
-                         @media (max-width: 999px) {
-                             font-size: 16px;
-                         }
-                     }
-                 }
-                 .subtext {
-                     display: flex;
-                     align-items: center;
-                     font-size: 20px;
-                     color: $blak;
-                     @media (max-width: 999px) {
-                         font-size: 16px;
-                     }
-                     svg {
-                         width: 24px;
-                         height: 24px;
-                         margin-right: $com-spacing-1;
-                     }
-                 }
-                 .icon {
-                     display: flex;
-                     align-items: center;
-                     svg {
-                         width: 19px;
-                         height: 18px;
-                     }
-                 }
-                 span {
-                     display: flex;
-                     align-items: center;
-                     font-size: 20px;
-                     @media (max-width: 999px) {
-                         font-size: 16px;
-                     }
-                     svg {
-                         width: 24px;
-                         height: 24px;
-                         margin-right: $com-spacing-1;
-                         &:last-child {
-                             margin: $zero;
-                         }
-                     }
-                 }
-             }
-         }
-         .accordion-item {
-             border: $zero;
-             margin-bottom: $com-spacing-5;
-             @media (max-width: 999px) {
-                 margin-bottom: $com-spacing-4;
-             }
-             &:last-child {
-                 margin: $zero;
-             }
-             .accordion-button {
-                 border-radius: $zero;
-                 border: $zero;
-                 background: #CCCCCC4D;
-                 border: 1.4px solid #FFFFFF;
-                 color: $blak;
-                 font-size: 22px;
-                 @media (max-width: 999px) {
-                     font-size: 18px;
-                 }
-                 &::after {
-                     background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%23A4342B' stroke-linecap='round' stroke-linejoin='round'%3e%3cpath d='m2 5 6 6 6-6'/%3e%3c/svg%3e");
-                 }
-             }
-             .accordion-body {
-                 padding-bottom: $zero;
-             }
-         }
-     }
- }
+.ordering-ways {
+    .rowbox {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: $com-spacing-4;
+        margin-top: $com-spacing-6;
+        @media (max-width: 999px) {
+            grid-template-columns: repeat(2, 1fr);
+            margin-top: $com-spacing-3;
+        }
+        @media (max-width: 678px) {
+            grid-template-columns: repeat(1, 1fr);
+        }
+    }
+    .item {
+        text-align: center;
+        background: $white;
+        box-shadow: 0px 4px 4px 0px #CCCCCC4D;
+        border-radius: 16px;
+        padding: $com-spacing-7;
+        @media (max-width: 999px) {
+            padding: $com-spacing-3;
+        }
+        svg {
+            width: 48px;
+            height: 48px;
+        }
+        .title {
+            text-align: center;
+            font-size: 24px;
+            color: #555457;
+            margin-top: $com-spacing-4;
+        }
+        p {
+            margin-top: $com-spacing-2;
+            text-align: center;
+            font-size: 20px;
+        }
+    }
+}
+
+.identity {
+    padding: $zero !important;
+    .inner {
+        background: #F6EFEF8F;
+        padding: $com-spacing-8 $zero;
+        overflow: hidden;
+        @media (max-width: 999px) {
+            padding: $com-spacing-6 $zero;
+        }
+        &:nth-child(even) {
+            background: $white;
+            .rowbox {
+                .item {
+                    &:last-child {
+                        order: -1;
+                    }
+                }
+            }
+        }
+        .rowbox {
+            display: grid;
+            align-items: center;
+            grid-template-columns: repeat(2, 1fr);
+            gap: $com-spacing-4;
+            margin-top: $com-spacing-6;
+            @media (max-width: 999px) {
+                grid-template-columns: repeat(1, 1fr);
+                margin-top: $com-spacing-3;
+            }
+        }
+        .text {
+            max-width: 764px;
+            margin: $zero $auto;
+            text-align: center;
+            font-size: 24px;
+            @media (max-width: 999px) {
+                font-size: 20px;
+            }
+        }
+        .item {
+            @media (max-width: 999px) {
+                text-align: center;
+            }
+            img {
+                max-width: $fullwidth;
+            }
+            .title {
+                @media (max-width: 999px) {
+                    text-align: center;
+                }
+            }
+            p {
+                font-size: 24px;
+                font-weight: 400;
+                margin-top: $com-spacing-4;
+                @media (max-width: 999px) {
+                    font-size: 18px;
+                    text-align: center;
+                }
+            }
+            .bottom {
+                margin-top: $com-spacing-4;
+            }
+        }
+    }
+}
+
+.customer {
+    .headtitle {
+        @include flex;
+        padding: $com-spacing-3;
+        background: $burntred;
+        .title {
+            color: $white;
+            text-align: center
+        }
+    }
+    .photo {
+        @include flex;
+        margin-top: $com-spacing-8;
+        @media (max-width: 999px) {
+            margin-top: $com-spacing-6;
+        }
+        img {
+            max-width: $fullwidth;
+        }
+    }
+}
+
+.contact {
+    .inner {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: $com-spacing-8;
+        max-width: $fullwidth;
+        padding: $com-spacing-8;
+        background: #B8B8B829;
+        border-radius: 24px;
+        @media (max-width: 999px) {
+            grid-template-columns: repeat(1, 1fr);
+            padding: $com-spacing-4;
+            gap: $com-spacing-6;
+        }
+    }
+    .item {
+        background: #B5B5B521;
+        border: 1px solid #FFFFFF4A;
+        border-radius: 24px;
+        padding: $com-spacing-6;
+        @media (max-width: 999px) {
+            padding: $com-spacing-4;
+        }
+        .media {
+            display: flex;
+            align-items: center;
+            gap: $com-spacing-1;
+            margin-top: $com-spacing-4;
+            a,
+            p {
+                font-size: 22px;
+                color: $blak;
+                @include transition(all 0.5s ease-in-out 0s);
+                @media (max-width: 999px) {
+                    font-size: 18px;
+                }
+            }
+            a:hover {
+                color: $burntred;
+            }
+        }
+        .social {
+            a {
+                background: $burntred;
+                svg {
+                    fill: $white;
+                }
+            }
+        }
+    }
+    .field {
+        margin-bottom: $com-spacing-6;
+        &:last-child {
+            margin: $zero;
+        }
+        .bottom {
+            width: $fullwidth;
+        }
+    }
+}
+
+.faqs {
+    padding-bottom: $zero !important;
+    .accordion {
+        padding: $com-spacing-8;
+        background: #FAF6F6;
+        border-radius: 24px;
+        @media (max-width: 999px) {
+            padding: $com-spacing-4;
+        }
+    }
+    .accordion-item {
+        border-radius: 20px;
+        border: $zero;
+        margin-bottom: $com-spacing-6;
+        overflow: hidden;
+        &:last-child {
+            margin: $zero;
+        }
+    }
+    .accordion-button:not(.collapsed) {
+        background: #a4342b21;
+    }
+    .accordion-button {
+        border: $zero;
+        background: none;
+        box-shadow: none;
+        font-size: 20px;
+        color: $blak;
+        &:focus {}
+    }
+    .accordion-body {
+        font-size: 16px;
+    }
+}
+
+.blogs {
+    .rowbox {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: $com-spacing-4;
+        max-width: $fullwidth;
+        @media (max-width: 999px) {
+            grid-template-columns: repeat(2, 1fr);
+        }
+        @media (max-width: 767px) {
+            grid-template-columns: repeat(1, 1fr);
+        }
+    }
+    .item {
+        position: relative;
+        background: $white;
+        border-radius: 16px;
+        overflow: hidden;
+        box-shadow: 0px 2px 6.8px 0px #CCCCCC82;
+        .photo {
+            display: block;
+            position: relative;
+            height: 268px;
+            background: $ofwhite;
+            overflow: hidden;
+            @media (max-width: 999px) {
+                height: 220px;
+            }
+            &:hover {
+                img {
+                    @include scale(1.15);
+                }
+            }
+            img {
+                width: $fullwidth;
+                height: $fullwidth;
+                object-fit: cover;
+                @include transition(all 0.5s ease-in-out 0s);
+            }
+        }
+        .card-body {
+            padding: $com-spacing-4;
+            .title {
+                display: -webkit-box;
+                -webkit-line-clamp: 1;
+                -webkit-box-orient: vertical;
+                overflow: hidden;
+                font-size: 24px;
+                @include transition(all 0.5s ease-in-out 0s);
+                &:hover {
+                    color: $burntred;
+                }
+                @media (max-width: 999px) {
+                    font-size: 20px;
+                }
+            }
+            p {
+                display: -webkit-box;
+                -webkit-line-clamp: 3;
+                -webkit-box-orient: vertical;
+                overflow: hidden;
+                font-size: 20px;
+                margin-top: $com-spacing-2;
+                @media (max-width: 999px) {
+                    font-size: 16px;
+                }
+            }
+        }
+        .flex {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-top: 1px solid #CCCCCC4D;
+            padding: $com-spacing-2 $com-spacing-3;
+            margin-top: $com-spacing-3;
+            .date {
+                display: flex;
+                align-items: center;
+                gap: $com-spacing-1;
+            }
+            .btnmore {
+                color: $burntred;
+                text-decoration: underline;
+                &:hover {
+                    text-decoration: none;
+                }
+            }
+        }
+    }
+    .inner {
+        margin: $zero $auto;
+        max-width: 960px;
+        .photo {
+            position: relative;
+            width: $fullwidth;
+            height: 490px;
+            background: $ofwhite;
+            overflow: hidden;
+            @media (max-width: 999px) {
+                height: 320px;
+            }
+            img {
+                width: $fullwidth;
+                height: $fullwidth;
+                object-fit: cover;
+            }
+        }
+        .date {
+            display: flex;
+            align-items: center;
+            gap: $com-spacing-1;
+            margin-top: $com-spacing-2;
+        }
+        .title {
+            font-size: 24px;
+            margin-top: $com-spacing-3;
+            @media (max-width: 999px) {
+                font-size: 20px;
+            }
+        }
+        p {
+            font-size: 20px;
+            margin-top: $com-spacing-2;
+            @media (max-width: 999px) {
+                font-size: 16px;
+            }
+        }
+        .itemshare {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            margin-top: $com-spacing-6;
+            padding-top: $com-spacing-4;
+            border-top: 1px solid $ofwhite;
+            .share {
+                p {
+                    display: flex;
+                    align-items: center;
+                    gap: $com-spacing-2;
+                    color: $blak;
+                    font-size: 16px;
+                }
+                .social {
+                    a {
+                        background: $burntred;
+                        svg {
+                            fill: $white;
+                        }
+                    }
+                }
+            }
+            .btnmore {
+                color: $burntred;
+                text-decoration: underline;
+                &:hover {
+                    text-decoration: none;
+                }
+            }
+        }
+    }
+}

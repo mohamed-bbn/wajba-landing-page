@@ -1,467 +1,104 @@
 .slider {
-    padding-top: $zero !important;
+    padding: $zero !important;
+    height: calc(100vh - 91px);
+    background: $burntred url(../assets/images/slider.png) no-repeat bottom center;
+    overflow: hidden;
+    @media (max-width: 999px) {
+        height: 80vh;
+    }
+    .carousel {
+        height: $fullwidth;
+    }
     &:hover {
-        .p-iconwrapper {
-            opacity: 1;
+        .carousel-control-next {
+            right: $com-spacing-3;
+        }
+        .carousel-control-prev {
+            left: $com-spacing-3;
         }
     }
-    .slide-item {
-        width: 96%;
-        height: 470px;
-        margin: $zero $auto;
+    .carousel-inner {
+        height: $fullwidth;
+    }
+    .carousel-item {
+        height: $fullwidth;
         overflow: hidden;
-        @media (max-width: 999px) {
-            width: $fullwidth;
-            height: 280px;
-        }
-        img {
-            width: $fullwidth;
-            height: $fullwidth;
-            object-fit: cover;
-            //  opacity: 0.4;
-            border-radius: 20px;
-            @include transition(all 0.5s ease-in-out 0s);
-            //  object-position: top;
-        }
-    }
-    .p-iconwrapper {
-        cursor: pointer;
-        width: 34px;
-        height: 34px;
-        border-radius: 50%;
-        background: #00000087;
-        opacity: 0;
-        @include transition(all 0.5s ease-in-out 0s);
-        @media (max-width: 999px) {
-            display: none;
-        }
-        &:hover {
-            background: $burntred;
-        }
-        svg {
-            width: 16px;
-            path {
-                fill: $white;
-            }
-        }
-    }
-    .icons {
-        width: $fullwidth;
-        background: $burntred;
-        margin-top: -100px;
-        padding: 140px $zero $com-spacing-9 $zero;
-        @media (max-width: 999px) {
-            padding: 122px $zero $com-spacing-7 $zero;
-        }
-        .title {
-            color: $white;
-            text-align: center;
-        }
-        .app-icons {
-            @include flex;
-            margin-top: $com-spacing-7;
-            @media (max-width: 999px) {
-                margin-top: $com-spacing-3;
-            }
-            a {
-                margin: $zero $com-spacing-3;
-                @media (max-width: 999px) {
-                    margin: $zero $com-spacing-2;
-                }
-                img {
-                    min-width: 280px;
-                    max-width: 280px;
-                    height: 85px;
-                    @include transition(all 0.5s ease-in-out 0s);
-                    @media (max-width: 999px) {
-                        min-width: 134px;
-                        max-width: 134px;
-                        height: $auto;
-                    }
-                }
-            }
-        }
-    }
-    #pn_id_1 .p-carousel-item {
-        width: $fullwidth;
-        text-align: center;
-        overflow: hidden;
-    }
-     ::ng-deep .center-mode-carousel .p-carousel-content {
-        overflow: visible;
-        position: relative;
-    }
-     ::ng-deep .center-mode-carousel .p-carousel-items-container {
-        overflow: visible !important;
-    }
-     ::ng-deep .center-mode-carousel .p-carousel-item {
-        transform: scale(0.8);
-        opacity: 0.5;
-        transition: all 0.4s ease;
-        pointer-events: none;
-        padding: 10px;
-    }
-     ::ng-deep .center-mode-carousel .p-carousel-item .slide-item img {
-        width: 100%;
-        border-radius: 12px;
-        transition: all 0.4s ease;
-    }
-     ::ng-deep .center-mode-carousel .p-carousel-item .slide-item.active {
-        transform: scale(1.05);
-        opacity: 1;
-        z-index: 2;
-        pointer-events: auto;
-    }
-     ::ng-deep .center-mode-carousel .p-carousel-item .slide-item.active img {
-        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
-    }
-    &.homeslider {
-        padding: $zero !important;
-        margin-top: $com-spacing-6;
-        @media (max-width: 999px) {
-            margin-top: $com-spacing-3;
-        }
-        .slide-item {
-            width: 100%;
-            height: 490px;
-            @media (max-width: 999px) {
-                height: 280px;
-            }
-        }
-        .p-carousel-content {
-            position: relative;
-            .p-carousel-prev-button,
-            .p-carousel-next-button {
-                position: absolute;
-                top: 50%;
-                z-index: 10;
-            }
-            .p-carousel-next-button {
-                right: $com-spacing-4;
-            }
-            .p-carousel-prev-button {
-                left: $com-spacing-4;
-            }
-        }
-    }
-}
-
-.menuslider {
-    .p-carousel-viewport {
-        margin: $zero -8px;
-        width: calc(100% + 16px);
-        margin-top: $com-spacing-6;
-        @media (max-width: 999px) {
-            margin-top: $com-spacing-3;
-        }
-    }
-    .p-iconwrapper {
-        display: none !important;
-    }
-    .slide-item {
-        border-radius: 24px;
-        background: #F5F5F5;
-        margin: $zero $com-spacing-2;
-        padding: $com-spacing-3;
-        //  box-shadow: 0px 6.32px 12.64px 0px #CCCCCC29;
-        text-align: center;
-        overflow: hidden;
-        .photo {
-            @include flex;
-            height: 94px;
-            overflow: hidden;
-            img {
-                max-width: $fullwidth;
-                max-height: $fullwidth;
-            }
-        }
-        .title {
-            text-align: center;
-            font-size: 22px;
-            font-weight: 600;
-            margin-top: $com-spacing-3;
-        }
-    }
-}
-
-.popular-items-slider,
-.all-items-slider {
-    padding-top: $zero !important;
-    .bottom {
-        border-radius: 60px;
-        min-width: 160px;
-    }
-    .p-carousel-viewport {
-        margin: $zero -8px;
-        width: calc(100% + 16px);
-        margin-top: $com-spacing-6;
-        @media (max-width: 999px) {
-            margin-top: $com-spacing-3;
-        }
-    }
-    .p-carousel-content-container {
-        overflow: inherit;
-    }
-    .p-carousel-content {
-        position: relative;
-        .p-carousel-prev-button,
-        .p-carousel-next-button {
-            position: absolute;
-            top: -35px;
-        }
-        .p-carousel-next-button {
-            right: $zero;
-        }
-        .p-carousel-prev-button {
-            right: 40px;
-        }
-    }
-    .p-iconwrapper {
-        cursor: pointer;
-        width: 34px;
-        height: 34px;
-        border-radius: 8px;
-        background: #F5F5F5;
-        @include transition(all 0.5s ease-in-out 0s);
         @media (max-width: 999px) {}
-        &:hover {
-            background: $burntred;
-            svg {
-                path {
-                    fill: $white;
-                }
-            }
-        }
-        svg {
-            width: 16px;
-            @include transition(all 0.5s ease-in-out 0s);
-            path {
-                fill: $burntred;
-            }
-        }
-    }
-    .slide-item {
-        border-radius: 24px;
-        background: $white;
-        border: 0.5px solid #E3E3E3;
-        margin: $zero $com-spacing-2;
-        overflow: hidden;
         .photo {
-            display: block;
-            width: $fullwidth;
-            height: 200px;
-            background: $ofwhite;
-            overflow: hidden;
-            img {
-                width: $fullwidth;
-                height: $fullwidth;
-                object-fit: cover;
-            }
-        }
-        .title {
-            display: -webkit-box;
-            -webkit-line-clamp: 1;
-            -webkit-box-orient: vertical;
-            overflow: hidden;
-            font-size: 16px;
-            font-weight: 500;
-            @include transition(all 0.5s ease-in-out 0s);
-            &:hover {
-                color: $burntred;
-            }
-        }
-        p {
-            display: -webkit-box;
-            -webkit-line-clamp: 3;
-            -webkit-box-orient: vertical;
-            overflow: hidden;
-            margin-top: $com-spacing-2;
-            line-height: 130%;
-        }
-        .flex {
+            max-width: 1280px;
+            margin: 0 auto;
             display: flex;
             align-items: center;
-            justify-content: space-between;
-            margin-top: $com-spacing-3;
-            .price {
-                color: $blak;
-                font-size: 16px;
-                font-weight: 700;
-            }
-            .addcart {
-                @include flex;
-                background: $white;
-                border-radius: 60px;
-                box-shadow: 0px 2px 8px 0px #00000026;
-                color: $burntred;
-                padding: $zero $com-spacing-3;
-                font-weight: 700;
-                @include transition(all 0.5s ease-in-out 0s);
-                &:hover {
-                    background: $burntred;
-                    color: $white;
-                    svg {
-                        fill: $white;
-                    }
-                }
-                svg {
-                    margin-right: 2;
-                    fill: $burntred;
-                    @include transition(all 0.5s ease-in-out 0s);
-                }
-            }
-        }
-    }
-}
-
-.home-offers {
-    .rowbox {
-        display: grid;
-        grid-template-columns: repeat(2, 1fr);
-        gap: $com-spacing-3;
-        @media (max-width: 999px) {
-            grid-template-columns: repeat(1, 1fr);
-        }
-    }
-    .item {
-        display: flex;
-        align-items: center;
-        position: relative;
-        padding: $com-spacing-6 70px;
-        border-radius: 24px;
-        height: 212px;
-        overflow: hidden;
-        @media (max-width: 550px) {
-            padding: $com-spacing-6;
-        }
-        img {
-            position: absolute;
-            top: $zero;
-            left: $zero;
-            width: $fullwidth;
-            height: $fullwidth;
-            object-fit: cover;
-        }
-        .text {
-            position: relative;
-            text-align: center;
-            .title {
-                color: $burntred;
-                text-align: center;
-                font-size: 20px;
-            }
-            p {
-                text-align: center;
-                color: $burntred;
-                font-size: 16px;
-            }
-            .bottom {
-                background: $none;
-                border: 1px solid $blak;
-                border-radius: 60px;
-                color: $burntred;
-                height: 35px;
-                margin-top: $com-spacing-2;
-                &:hover {
-                    background: $blak;
-                    color: $white;
-                }
-            }
-        }
-    }
-}
-
-.home-beverages {
-    padding-top: $zero !important;
-    .rowbox {
-        display: grid;
-        grid-template-columns: repeat(3, 1fr);
-        gap: $com-spacing-3;
-        margin-top: $com-spacing-6;
-        @media (max-width: 999px) {
-            grid-template-columns: repeat(2, 1fr);
-            margin-top: $com-spacing-3;
-        }
-        @media (max-width: 767px) {
-            grid-template-columns: repeat(1, 1fr);
-        }
-    }
-    .item {
-        display: flex;
-        align-items: center;
-        position: relative;
-        border-radius: 16px;
-        // height: 212px;
-        background: $white;
-        border: 0.5px solid #E3E3E3;
-        overflow: hidden;
-        .photo {
-            display: block;
-            min-width: 108px;
-            max-width: 108px;
-            min-height: 124px;
+            justify-content: flex-end;
             height: $fullwidth;
             img {
-                width: $fullwidth;
-                height: $fullwidth;
-                object-fit: cover;
+                max-width: 50%;
+                max-height: $fullwidth;
+                @media (max-width: 999px) {
+                    max-width: 80%;
+                }
             }
         }
-        .text {
-            position: relative;
-            padding: $com-spacing-3;
-            width: $fullwidth;
+    }
+    .carousel-control-next,
+    .carousel-control-prev {
+        width: $auto;
+        height: 28px;
+        top: 50%;
+        opacity: 1;
+        margin-top: -24px;
+        @include transition(all 0.5s ease-in-out 0s);
+        svg {
+            width: 28px;
+            height: 28px;
+            fill: $white;
+            @include transition(all 0.5s ease-in-out 0s);
+        }
+        &:hover {
+            svg {
+                fill: $blue;
+            }
+        }
+    }
+    .carousel-control-next {
+        right: -90px;
+    }
+    .carousel-control-prev {
+        left: -90px;
+        svg {
+            @include rotate(180deg);
+        }
+    }
+    .container {
+        display: flex;
+        align-items: center;
+        position: absolute;
+        left: $zero;
+        right: $zero;
+        top: $zero;
+        height: $fullwidth;
+        .contant {
+            max-width: 50%;
+            @media (max-width: 999px) {
+                max-width: $fullwidth;
+            }
             .title {
-                display: -webkit-box;
-                -webkit-line-clamp: 1;
-                -webkit-box-orient: vertical;
-                overflow: hidden;
-                font-size: 16px;
-                font-weight: 600;
-                @include transition(all 0.5s ease-in-out 0s);
-                &:hover {
-                    color: $burntred;
-                }
+                color: $white;
             }
             p {
-                display: -webkit-box;
-                -webkit-line-clamp: 2;
-                -webkit-box-orient: vertical;
-                overflow: hidden;
-                line-height: 130%;
-                margin-top: $com-spacing-1;
-            }
-            .flex {
-                display: flex;
-                align-items: center;
-                justify-content: space-between;
-                margin-top: $com-spacing-3;
-                .price {
-                    color: $blak;
-                    font-size: 16px;
-                    font-weight: 700;
+                color: $white;
+                font-size: 20px;
+                margin-top: $com-spacing-2;
+                @media (max-width: 999px) {
+                    display: none;
                 }
-                .addcart {
-                    @include flex;
-                    background: $white;
-                    border-radius: 60px;
-                    box-shadow: 0px 2px 8px 0px #00000026;
-                    color: $burntred;
-                    padding: $zero $com-spacing-3;
-                    font-weight: 700;
-                    @include transition(all 0.5s ease-in-out 0s);
-                    &:hover {
-                        background: $burntred;
-                        color: $white;
-                        svg {
-                            fill: $white;
-                        }
-                    }
-                    svg {
-                        margin-right: 2;
-                        fill: $burntred;
-                        @include transition(all 0.5s ease-in-out 0s);
-                    }
+            }
+            .bottom {
+                background: $white;
+                color: $burntred;
+                margin-top: $com-spacing-4;
+                &:hover {
+                    opacity: 0.7;
                 }
             }
         }
