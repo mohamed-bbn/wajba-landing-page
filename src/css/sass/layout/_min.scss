@@ -1,0 +1,340 @@
+ .typeorder {
+     @include section;
+     padding-bottom: $zero !important;
+     .btnselect {
+         display: flex;
+         align-items: center;
+         margin: $zero $auto;
+         max-width: 765px;
+         height: 48px;
+         border-radius: 8px;
+         padding: $zero $com-spacing-3;
+         cursor: pointer;
+         border: 1.17px solid #616161;
+         svg {
+             margin-left: $com-spacing-3;
+         }
+     }
+     .modal {
+         background: #000000a1;
+         .modal-body {
+             padding: $zero;
+         }
+         .modal-content {
+             overflow: hidden;
+             border-radius: 24px;
+         }
+         .btn-close {
+             @include flex;
+             position: absolute;
+             right: $com-spacing-3;
+             top: $com-spacing-3;
+             width: 14px;
+             height: 14px;
+             z-index: 1;
+             border-radius: 50%;
+             border: 1px solid $red;
+             background: $white;
+             opacity: 1;
+             z-index: 20;
+             svg {
+                 fill: $red;
+                 width: 12px;
+                 height: 12px;
+             }
+         }
+         .field {
+             position: relative;
+             margin: $com-spacing-3 $auto $zero $auto;
+             max-width: 90%;
+         }
+         .nav-tabs {
+             position: relative;
+             max-width: 90%;
+             background: $white;
+             border-radius: 10px;
+             padding: $com-spacing-3;
+             padding-top: $zero;
+             border: $zero;
+             border: 1px solid #C7C7C7;
+             justify-content: center;
+             margin: $com-spacing-3 $auto $zero $auto;
+             z-index: 10;
+             li {
+                 border: $zero;
+                 margin: $com-spacing-3 $com-spacing-2 $zero $com-spacing-2;
+                 @media (max-width: 999px) {
+                     margin: $com-spacing-3 $com-spacing-1 $zero $com-spacing-1;
+                 }
+                 a {
+                     @include flex;
+                     border: $zero;
+                     background: #CCCCCC80;
+                     min-width: 156px;
+                     height: 48px;
+                     border-radius: 10px;
+                     color: $blak;
+                     font-size: 20px;
+                     @include transition(all 0.5s ease-in-out 0s);
+                     &:hover,
+                     &.active {
+                         background: $burntred;
+                         color: $white;
+                     }
+                     @media (max-width: 999px) {
+                         font-size: 14px;
+                         min-width: inherit;
+                         height: 38px;
+                     }
+                 }
+             }
+         }
+         .iframemap {
+             width: $fullwidth;
+             height: 500px;
+             margin-top: -145px;
+             @media (max-width: 999px) {
+                 height: 400px;
+             }
+             @media (max-width: 462px) {
+                 margin-top: -184px;
+             }
+             iframe {
+                 display: block;
+                 width: $fullwidth;
+                 height: $fullwidth;
+                 border: $zero;
+             }
+         }
+         .lacation {
+             padding: $com-spacing-6;
+             @media (max-width: 999px) {
+                 padding: $com-spacing-3;
+             }
+             .bottom {
+                 width: $fullwidth;
+                 margin-top: $com-spacing-3;
+             }
+         }
+         .photo {
+             position: absolute;
+             inset: 0;
+             width: $fullwidth;
+             height: $fullwidth;
+             &::after {
+                 content: "";
+                 position: absolute;
+                 inset: 0;
+                 background: #000000a6;
+             }
+             img {
+                 width: $fullwidth;
+                 height: $fullwidth;
+                 object-fit: cover;
+             }
+         }
+         form {
+             position: relative;
+         }
+         .inputs {
+             max-width: 80%;
+             background: $white;
+             border-radius: 16px;
+             margin: $com-spacing-6 $auto $zero $auto;
+             overflow: hidden;
+             @media (max-width: 667px) {
+                 max-width: 90%;
+                 .row {
+                     display: block;
+                 }
+             }
+             .col {
+                 position: relative;
+                 border-right: 2px solid #C7C7C7;
+                 &.pl-4 {
+                     padding-left: 36px;
+                 }
+                 &:last-child {
+                     border-right: $zero;
+                 }
+                 @media (max-width: 667px) {
+                     border: $zero;
+                     border-bottom: 2px solid #C7C7C7;
+                     &:last-child {
+                         border-bottom: $zero;
+                     }
+                 }
+             }
+             .form-control {
+                 border-radius: $zero;
+                 border: $zero !important;
+                 padding-right: $zero;
+             }
+             .icon {
+                 position: absolute;
+                 left: $com-spacing-5;
+                 top: $com-spacing-2;
+             }
+         }
+         .subinputs {
+             margin: $zero $auto $com-spacing-8 $auto;
+             max-width: 80%;
+             padding: $com-spacing-6;
+             @media (max-width: 667px) {
+                 max-width: $fullwidth;
+                 padding-top: $zero;
+             }
+             .field {
+                 max-width: $fullwidth;
+             }
+             .bottom {
+                 width: $fullwidth;
+             }
+         }
+     }
+ }
+ 
+ .ordereat {
+     .title {
+         text-align: center;
+     }
+     .app-icons {
+         @include flex;
+         margin-top: $com-spacing-6;
+         @media (max-width: 999px) {
+             margin-top: $com-spacing-3;
+         }
+         a {
+             margin: $zero $com-spacing-3;
+             @media (max-width: 999px) {
+                 margin: $zero $com-spacing-2;
+             }
+             img {
+                 min-width: 280px;
+                 max-width: 280px;
+                 height: 85px;
+                 @include transition(all 0.5s ease-in-out 0s);
+                 @media (max-width: 999px) {
+                     min-width: 134px;
+                     max-width: 134px;
+                     height: $auto;
+                 }
+             }
+         }
+     }
+ }
+ 
+ .itemabout {
+     .rowbox {
+         display: grid;
+         grid-template-columns: repeat(2, 1fr);
+         gap: $com-spacing-8;
+         @media (max-width: 999px) {
+             grid-template-columns: 1fr;
+             gap: $zero;
+         }
+     }
+     .item {
+         position: relative;
+         background: $white;
+         border-radius: 16px;
+         padding: $com-spacing-6;
+         box-shadow: 0px 4px 16px 0px #CCCCCC4D;
+         margin-top: $com-spacing-6;
+         @media (max-width: 999px) {
+             padding: $com-spacing-4;
+         }
+         .title {
+             font-size: 20px;
+             font-weight: 500;
+         }
+         .text {
+             margin-top: $com-spacing-1;
+         }
+         .listtext {
+             margin-top: $com-spacing-6;
+             li {
+                 display: flex;
+                 align-items: center;
+                 justify-content: space-between;
+                 margin-top: $com-spacing-6;
+                 .star {
+                     display: flex;
+                     align-items: center;
+                     p {
+                         font-size: 20px;
+                         color: $blak;
+                         @media (max-width: 999px) {
+                             font-size: 16px;
+                         }
+                     }
+                 }
+                 .subtext {
+                     display: flex;
+                     align-items: center;
+                     font-size: 20px;
+                     color: $blak;
+                     @media (max-width: 999px) {
+                         font-size: 16px;
+                     }
+                     svg {
+                         width: 24px;
+                         height: 24px;
+                         margin-right: $com-spacing-1;
+                     }
+                 }
+                 .icon {
+                     display: flex;
+                     align-items: center;
+                     svg {
+                         width: 19px;
+                         height: 18px;
+                     }
+                 }
+                 span {
+                     display: flex;
+                     align-items: center;
+                     font-size: 20px;
+                     @media (max-width: 999px) {
+                         font-size: 16px;
+                     }
+                     svg {
+                         width: 24px;
+                         height: 24px;
+                         margin-right: $com-spacing-1;
+                         &:last-child {
+                             margin: $zero;
+                         }
+                     }
+                 }
+             }
+         }
+         .accordion-item {
+             border: $zero;
+             margin-bottom: $com-spacing-5;
+             @media (max-width: 999px) {
+                 margin-bottom: $com-spacing-4;
+             }
+             &:last-child {
+                 margin: $zero;
+             }
+             .accordion-button {
+                 border-radius: $zero;
+                 border: $zero;
+                 background: #CCCCCC4D;
+                 border: 1.4px solid #FFFFFF;
+                 color: $blak;
+                 font-size: 22px;
+                 @media (max-width: 999px) {
+                     font-size: 18px;
+                 }
+                 &::after {
+                     background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%23A4342B' stroke-linecap='round' stroke-linejoin='round'%3e%3cpath d='m2 5 6 6 6-6'/%3e%3c/svg%3e");
+                 }
+             }
+             .accordion-body {
+                 padding-bottom: $zero;
+             }
+         }
+     }
+ }

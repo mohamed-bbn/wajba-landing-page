@@ -1,0 +1,225 @@
+@import 'helpers/mixins';
+@import 'helpers/variables';
+@import 'layout/header';
+@import 'layout/min';
+@import 'layout/slider';
+@import 'layout/authentication';
+@import 'layout/error404';
+@import 'layout/footer';
+html,
+body,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+a,
+img,
+ul,
+li,
+hr,
+strong,
+b,
+input,
+select,
+textarea,
+.highcharts-title,
+.highcharts-axis-labels,
+.highcharts-yaxis-title {
+    @include reset;
+}
+
+body {}
+
+::-webkit-scrollbar {
+    width: 5px;
+    height: $zero;
+}
+
+::-webkit-scrollbar-track {
+    background: #D9D9D9;
+}
+
+::-webkit-scrollbar-thumb {
+    background-color: $burntred;
+    cursor: pointer;
+}
+
+.che-box {
+    @include check-box;
+}
+
+a {
+    cursor: pointer;
+    text-transform: capitalize;
+}
+
+.minhead {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    .seemore {
+        text-decoration: underline;
+        color: $burntred;
+        &:hover {
+            text-decoration: none;
+        }
+    }
+}
+
+select.form-control {
+    -webkit-appearance: none;
+    background: $white url(/assets/images/arrowselect.svg) no-repeat;
+    background-position: right $com-spacing-3 center;
+    @include transition(all 0.5s ease-in-out 0s);
+}
+
+@media (min-width: 1200px) {
+    .container,
+    .container-lg,
+    .container-md,
+    .container-sm,
+    .container-xl {
+        max-width: 1280px;
+    }
+}
+
+textarea.form-control {
+    height: 112px;
+    resize: none;
+}
+
+section {
+    @include section;
+}
+
+.title {
+    @include title;
+}
+
+.bottom {
+    @include bottom;
+}
+
+.alert {
+    display: flex;
+    align-items: center;
+    border: $zero;
+    margin: $zero;
+    margin-top: $com-spacing-4;
+    padding: $com-spacing-4;
+    border-radius: 4px;
+    font-size: 18px;
+    height: 60px;
+    color: $white;
+    svg {
+        min-width: 36px;
+        max-width: 36px;
+        max-height: 36px;
+        margin-right: $com-spacing-2;
+    }
+    .btn-close {
+        position: absolute;
+        right: $com-spacing-4;
+        top: $com-spacing-5;
+        font-size: 14px;
+        opacity: 1;
+        background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%23fff'%3e%3cpath d='M.293.293a1 1 0 0 1 1.414 0L8 6.586 14.293.293a1 1 0 1 1 1.414 1.414L9.414 8l6.293 6.293a1 1 0 0 1-1.414 1.414L8 9.414l-6.293 6.293a1 1 0 0 1-1.414-1.414L6.586 8 .293 1.707a1 1 0 0 1 0-1.414'/%3e%3c/svg%3e");
+        &:focus {
+            box-shadow: none;
+        }
+    }
+    &.alert-success {
+        background: #15CF74;
+    }
+    &.alert-warning {
+        background: #F9A926;
+    }
+    &.alert-danger {
+        background: #E50505;
+    }
+}
+
+.form-control {
+    @include input
+}
+
+.pagination {
+    width: $fullwidth;
+    margin-top: $com-spacing-7;
+    justify-content: center;
+    overflow: hidden;
+    @media (max-width: 999px) {
+        margin-top: $com-spacing-6;
+        padding-bottom: $com-spacing-3;
+        overflow-x: scroll;
+        justify-content: flex-start;
+    }
+    li {
+        display: $inline;
+        margin: $zero $com-spacing-2;
+        a,
+        span {
+            @include flex;
+            text-align: center;
+            color: $blak;
+            @include border-radius(16px !important);
+            min-width: 44px;
+            height: 44px;
+            border: $zero;
+            background: #E6E6E6;
+            @include transition(all 0.5s ease-in-out 0s);
+            color: #8B8B8B;
+        }
+        svg {
+            width: 12px;
+            height: 12px;
+            @include transition(all 0.5s ease-in-out 0s);
+        }
+        &:first-child,
+        &:last-child {
+            min-width: 84px;
+            a {
+                color: $burntred;
+                font-size: 12px;
+                svg {
+                    max-width: 12px;
+                    height: 12px;
+                    fill: $burntred;
+                }
+            }
+        }
+        &:last-child {
+            margin-left: $zero;
+            svg {
+                transform: rotate(90deg);
+                margin-right: $com-spacing-1;
+            }
+        }
+        &:first-child {
+            margin-right: $zero;
+            svg {
+                transform: rotate(-90deg);
+                margin-left: $com-spacing-1;
+            }
+        }
+    }
+    .page-link.active,
+    .page-link:hover {
+        background: $burntred !important;
+        color: $white !important;
+        svg {
+            fill: $white;
+        }
+    }
+}
+
+.maplink {
+    @include maplink;
+}
+
+.social {
+    @include social;
+}

@@ -1,0 +1,186 @@
+.scroll-to-top {
+    @include position(fixed, $right: -100px, $bottom: $com-spacing-3);
+    @include flex;
+    width: 38px;
+    height: 38px;
+    border: $zero;
+    z-index: 998;
+    border-radius: 50%;
+    background: $blak;
+    cursor: pointer;
+    @include transition(all 0.5s ease-in-out 0s);
+    &.show {
+        right: $com-spacing-6;
+        opacity: 1;
+    }
+    &:hover {
+        background: $burntred;
+    }
+    svg {
+        @include rotate(90deg);
+        width: 15px;
+        height: 15px;
+        path {
+            fill: $white;
+        }
+    }
+}
+
+.footer {
+    position: relative;
+    width: $fullwidth;
+    background: $burntred;
+    .container {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 12px;
+        @media (max-width: 999px) {
+            grid-template-columns: repeat(1, 1fr);
+        }
+    }
+    .item {
+        margin-top: $com-spacing-8;
+        @media (max-width: 999px) {
+            margin-top: $com-spacing-6;
+        }
+        &:nth-child(2) {
+            margin-left: 88px;
+            @media (max-width: 999px) {
+                margin-left: $zero;
+            }
+        }
+        &:nth-child(3) {
+            margin-left: $com-spacing-8;
+            @media (max-width: 999px) {
+                margin-left: $zero;
+            }
+        }
+        .title {
+            color: $white;
+            font-size: 18px;
+            font-weight: 800;
+            @media (max-width: 999px) {
+                text-align: center;
+            }
+        }
+        .logo {
+            @media (max-width: 999px) {
+                width: $fullwidth;
+                text-align: center;
+            }
+            img {
+                max-width: 82px
+            }
+        }
+        p {
+            margin-top: $com-spacing-6;
+            color: $white;
+            font-size: 12px;
+            @media (max-width: 999px) {
+                text-align: center;
+            }
+        }
+        .newsletter {
+            position: relative;
+            max-width: 340px;
+            margin-top: $com-spacing-3;
+            @media (max-width: 999px) {
+                max-width: $fullwidth;
+            }
+            .form-control {
+                padding-right: 116px;
+            }
+            .bottom {
+                position: absolute;
+                right: $com-spacing-2;
+                top: $com-spacing-2;
+                max-width: 100px;
+                height: 32px;
+            }
+        }
+        .social {
+            @media (max-width: 999px) {
+                justify-content: center;
+                a {
+                    margin: $zero $com-spacing-1;
+                }
+            }
+        }
+        .icons {
+            margin-top: $com-spacing-6;
+            .title {
+                font-size: 14px;
+                font-weight: 400;
+            }
+        }
+        .app-icons {
+            display: flex;
+            align-items: center;
+            margin-top: $com-spacing-3;
+            @media (max-width: 999px) {
+                justify-content: center;
+            }
+            a {
+                margin-right: $com-spacing-3;
+                &:last-child {
+                    margin-right: $zero;
+                }
+                @media (max-width: 999px) {
+                    margin: $zero $com-spacing-2;
+                }
+                img {
+                    min-width: 130px;
+                    max-width: 130px;
+                    height: 38px;
+                    @include transition(all 0.5s ease-in-out 0s);
+                    @media (max-width: 999px) {
+                        height: $auto;
+                    }
+                }
+            }
+        }
+        .media {
+            display: flex;
+            align-items: center;
+            margin-top: $com-spacing-4;
+            @media (max-width: 999px) {
+                justify-content: center;
+            }
+            a {
+                color: $white;
+                &:hover {
+                    text-decoration: underline;
+                }
+            }
+            svg {
+                fill: $white;
+                margin-right: $com-spacing-2;
+            }
+        }
+        .navmenu {
+            a {
+                @include hyprlink;
+                margin-bottom: $com-spacing-2;
+                &:last-child {
+                    margin: $zero;
+                }
+                @media (max-width: 999px) {
+                    justify-content: center;
+                }
+            }
+        }
+    }
+    .copyright {
+        @include flex;
+        width: $fullwidth;
+        padding: $com-spacing-4 $com-spacing-3;
+        border-top: 1px solid $white;
+        margin-top: $com-spacing-8;
+        p {
+            color: $white;
+        }
+        @media (max-width: 999px) {
+            margin-top: $com-spacing-6;
+        }
+    }
+}
